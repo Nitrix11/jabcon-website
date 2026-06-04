@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme('colors.gray.200');
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: #ffffff;
+    color: #0f0f28;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .text-gradient-brand {
+    background: linear-gradient(135deg, #0038FF, #0080FF, #32C5FF);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .bg-gradient-brand {
+    background: linear-gradient(135deg, #0038FF, #0080FF, #32C5FF);
+  }
+  .bg-gradient-luxe {
+    background: linear-gradient(180deg, #080814, #111130);
+  }
+  .shadow-luxe {
+    box-shadow: 0 30px 80px -20px rgba(0, 56, 255, 0.35);
+  }
+  .shadow-glow {
+    box-shadow: 0 0 60px rgba(50, 197, 255, 0.4);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+  }
+  .glass-dark {
+    background: rgba(8, 8, 20, 0.65);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+  }
+  .grid-blueprint {
+    background-image:
+      linear-gradient(rgba(0, 56, 255, 0.15) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 56, 255, 0.15) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
